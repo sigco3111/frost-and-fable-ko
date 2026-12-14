@@ -13,5 +13,5 @@
 ## 원작과 출처
 
 - 원작: [souranyp-stack/frost-and-fable](https://github.com/souranyp-stack/frost-and-fable), 기준 커밋 `28a1f711f574e78626c19b437942fc1d79d610f5`. 원작의 재배포 라이선스는 확인되지 않았으며 원작 권리는 원작자에게 있습니다.
-- 원본 스케이터 GLB와 원본 애니메이션·의상 텍스처는 포함하지 않았습니다. [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)의 CC0 모델에 새 스케이트, 의상 배색과 스케이팅 리그를 적용했습니다. 동작은 게임에 있던 코드 기반 애니메이션을 사용합니다.
+- 원본 스케이터 GLB와 의상 텍스처는 포함하지 않았습니다. [Kenney Animated Characters Protagonists](https://kenney.nl/assets/animated-characters-protagonists)의 CC0 모델에 새 스케이트, 의상 배색과 스케이팅 리그를 적용했습니다. 스케이팅 동작은 게임에 있던 코드 기반 애니메이션을 사용하고, 걷기·달리기·앉기·머그 들기 등 부족했던 동작은 원작의 애니메이션 클립을 이 모델의 뼈대에 맞게 변환해 넣었습니다.
 - [Kenney 모델 고지](3-KENNEY-LICENSE.txt) · [Noto Sans KR 글꼴 고지(SIL OFL 1.1)](4-OFL-NotoSansKR.txt)
